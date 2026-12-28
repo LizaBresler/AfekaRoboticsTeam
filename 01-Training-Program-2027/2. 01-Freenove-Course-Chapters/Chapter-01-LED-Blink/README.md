@@ -15,4 +15,3 @@ Code Files
 
 • 01_blink_3s_1s.ino – Custom timing blink (3 seconds ON, 1 second OFF) using a global pin variable.
 
-Hardware Demo
